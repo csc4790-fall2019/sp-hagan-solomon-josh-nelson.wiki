@@ -22,7 +22,7 @@
 * HTML
 * flask/django
 
-**jdob**: OK - 9/12/19
+**jdob**: :white_check_mark: - 9/12/19
  
 ## References
 https://en.wikipedia.org/wiki/Reddit
