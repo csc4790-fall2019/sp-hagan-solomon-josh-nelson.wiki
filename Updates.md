@@ -1,5 +1,7 @@
 # Weekly Update 
+9/20/19
 
+Nelson - This week I worked on gaining a better understanding of NLP in order to estimate our projects workload more accurately. I worked on a script taken directly from a tutorial. As I worked through the example I looked up various methods from the sklearn library and looked into the naive-bayes algorithm, among others. I found out that the project will be much more challenging because of the difficulty in finding accessible resources that explain the math and logic behind machine learning with regards to NLP. Not only does it take a lot of time to find digestible information, but also I am starting to realize that the scope of our project might have to be narrowed for the short term in order to finish concrete features by the end of this sprint (sprint 1). I plan to have the proof of concept finalized, with live scraping and a predicted outcome for any given input earlier next week so that we can prepare our live demo in the second half. 
 
 # Past Updates
 
