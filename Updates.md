@@ -5,6 +5,9 @@ Nelson - This week I worked on gaining a better understanding of NLP in order to
 
 Hagan - This week I continued to work on the front end for our project.  Working with Express, CSS, and other HTML technologies I created a very basic skeleton for the website. It serves its purpose as is simple to understand and use. I am going to continue to work on the website adding a results page for when we tie our project together.  For next week I plan on working on increasing the complexity and the UX of the site as well as working on hosting our site on a personal server.  For the blockers that I expect to face is the unfamiliarity of hosting a website on a server as I have never done that before and am not sure about how ill go about it.  A major blocker for our team in general has just been figuring out where to start, Machine Learning is very complicated and I believe we may have overestimated our original ability to create a proof of concept so soon.  If we continue to work hard i'm sure we can overcome these difficulties and achieve our goals.
 
+Solomon - This week I caught myself up with NLTK and the reddit api. We discussed a decent amount on how we should tokenize our content and how we could store our data for local cache purposes (demos and reoccurring subreddit checks). I, including my other team members, have been researching and familiarizing myself with the concepts of machine learning and PRAW but are finding difficulty connection the dots between having the data sets and actually having an application learn something. We have contacted Dr. Mitchell last week and are still waiting for him to provide us some material to further our understanding here. Next week, I will prepare a data set we can work off of and run some tests to begin having something learn with the material Dr. Mitchell provides.
+
+
 # Past Updates
 
 9/12/19
