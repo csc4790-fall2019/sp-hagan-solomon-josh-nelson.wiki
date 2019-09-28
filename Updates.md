@@ -7,6 +7,8 @@ Nelson - This week I worked on changing the scraper for sprint 1. In order to tr
 
 Hagan - This week I continued work on the front end aspect of our project building and connecting a test results page to our home page.  So far all of the front end of the project has been built using node.js, html, and css.  However after looking into connecting the front end with the backend we realized using node.js might not be the best method as most of our algorithm is built using Python libraries.  This posed a significant problem.  This will most likely result in us throwing out what we have for the front end of the project so far and using either Django or Flask which can work with Python.  This week I was also able to start hosting our website using Josh's personal server.  It was really cool to have the test site up and running and seeing that people could visit it.  This inspired me to purchase the domain name KarmaWhore.us and register the DNS so that people could actually visit our website without entering an IP address.  All of this along with the first sprint review led to a very productive week.
 
+Solomon - This week I worked with my group to prepare for sprint 1. It seemed as though many of us were busy this week as we began to REALLY ramp things up only a few days before the presentation. Because of it, we scrambled to figure out what wanted to demo. I was able to help with the scrapping and the logistical presentation details. I also focused on furthering my understanding on how to make the learning algorithm learn from its previous trials. Next week I hope to help ramp up our learning algorithm to not just determine its prediction off of words but off of trends.
+
 # Past Updates
 
 **9/20/19**
