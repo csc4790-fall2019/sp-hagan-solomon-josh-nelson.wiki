@@ -6,6 +6,8 @@ Josh - This week was a difficult week, as I hit a few blockers. The first major 
 
 Hagan- This week was more of a research week, like we mentioned in our sprint review last week we recognized that we would more than likely need to redo our webpage that we had built.  The webpage was built using Node JS, CSS, and html.  Since most of our project was built using Python we recognized we will encounter some difficulties when trying to connect the front end with the back end.  Like mentioned in our sprint review we were looking into either using Django or Flask.  After some research Django seemed to be the most optimal to use due to its functionality and flexibility.  I spent the rest of the week looking into how to set up a basic webpage with Django and starting to recreate the webpage.  Some of the potential blockers is the fact that I’m learning Django on the fly as I try and recreate the page, as well as attempting to connect the front end with the back end.
 
+Solomon - This week I was unable to do too much. I had to focus on midterms as well as have two interviews this week. When I did attempt to work this week, one of the blockers I faced was the fact that we are using a flask application that needs a virtual environment to run it and so I was stumped for some time. Next week, I have more midterms as well as two more interviews and I am attending the SASE (Society of Asian Scientist and Engineers) conference so I will be gone from Wednesday till Sunday. I can work remotely but will not be sure if I have internet connection or a means of using my laptop (dies without me charging it).
+
 # Past Updates
 
 ***9/27/19***
