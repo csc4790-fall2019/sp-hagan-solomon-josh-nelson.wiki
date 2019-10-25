@@ -1,4 +1,8 @@
 # Weekly Update 
+**10/24/19**
+Hagan - 
+
+# Past Updates
 **10/10/19**
 
 Hagan- This week I continued to work on the website in conjunction with the rest of the team.  After meeting up throughout the week we decided that even though I had looked into using Django in previous weeks, Flask looked like the better option because of how easy it was to use.  I spent the beginning part of the week looking into Flask and judging how easy it would be to transition the website we currently were running with Node JS over to Flask.  Luckily Flask is very easy to use and we were able to set it up with relative ease.  Transitioning the website was also very simple, where we ran into problems this week was with actually getting Flask set up on our server.  We did not realize that Flask was designed to be hosted on your personal computer and not automatically accessible to other networks.  Luckily after sifting through the quick start guide we found the fix and our website was up and running again, with the new and improved Flask.  While this was going on Nelson was looking into creating a login feature for the website which would be a cool addition to the site.  One of the biggest blockers I anticipate facing in the coming weeks is tying the front end and the back end together.  I think we have a little more work to do on other areas before we can say what exactly we want the whole complete process to look and feel like, which will shape our work in the coming weeks.  
@@ -8,8 +12,6 @@ Nelson- This week I worked on Flask and the user experience. I worked on creatin
 Solomon - This week as expected has been very occupied with midterms. I have not been able to look at the code too much because of it. In addition to this I was sent out by the school to Pittsburgh to attend an engineering and scientist conference. Next week will be difficult to continue as well because I will be in Cancun for fall break. After that I will be able to help with Flask and the backend database work. 
 
 Josh - This week I tried out the SVM classifier and found out that it gave a much worse accuracy than our current one. I also implemented a different version of the Naive Bayes classifier using code that Dr. Mitchell shared with us as a reference. Initially, I thought that it was performing better, but I soon found out that it was just classifying everything as one type. Therefore, it gave a high overall accuracy, but an accuracy near zero for classifying posts that are likely to succeed. However, because this code is lower level than our previous classifier, we have more opportunities for adjustments. I added a weighting to our new algorithm and managed to increase the accuracy significantly. I also helped set up Flask on my droplet server. There were not necessarily any blockers that I faced this week, although we ran into some trouble setting up Flask. We were able to alleviate any issues during class on Thursday. Next week I'm going to continue working on improving the algorithm by tinkering with our new code and exploring more options, and now that we finally have Flask up and running, we should be able to work on combining our front-end and back-end.
-
-# Past Updates
 
 **10/3/19**
 
