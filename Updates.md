@@ -1,6 +1,6 @@
 # Weekly Update 
 **10/24/19**
-Hagan - 
+Hagan - This week was a really great week for our team in terms of progress on the project.  We were able to pair the back end with the front end which was a really great milestone for us to meet.  We developed an idea to organize the web app in a more effective manner as well as make it more functional for connecting with the back end.  We revamped the website completely changing the homepage by removing the Title and Content boxes and leaving only a new feature.  The feature we added a involves a user choosing the subreddit that they would like to test in (we currently have two options r/CasualConversation and r/AskReddit).  Once they choose the subreddit they are redirected to a new subreddit specific page.  This page has the title and content textboxes contained on the previous version of the home page.  The pages still seemed a little bare and we had the idea of embedding posts from each subreddit at the bottom of the page containing some rules regarding posts in each subreddit.  This way the user could see some of the guidelines of the subreddit.
 
 # Past Updates
 **10/10/19**
