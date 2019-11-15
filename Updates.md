@@ -1,4 +1,9 @@
 # Weekly Update 
+**11/14/2019**
+Hagan - This week our main focus was bringing everything together to prepare for the third sprint review.  As was seen with the sprint review we had realized that our previous work with the algorithm had some mistakes which were skewing our results and we were deciding upon the best course of action to take in regards to presenting.  At the end of the day we decided that even though our accuracy was technically lower, it was better to focus on the positives and convey that even though its lower it technically is more accurate and were pulling from a larger data set.  On top of this we decided to add bootstrap to the website in order to standardize it and overcome issues that were leading to different displays in browsers such as Firefox or Chrome.  Overall this week led to us realizing that we can pivot our project from what we originally anticipated in September and hopefully add some cool new features that the user will enjoy.
+
+
+# Past Updates
 **11/8/2019**
 Hagan - This week I continued to work on updating the website.  It has been an interesting process to try and style the website to update its look and make it the most functional.  I think its coming along well.  We should be adequately prepared for next-weeks sprint review.  I was not able to put in as much time as I would have liked to polish up the website because of NROTC's Fall Ball being held this Friday which is taking a majority of my time to plan and organize.  I hope to have the website in finished and working condition this weekend.  I do not really predict any blockers occurring in the future with regards to website, the only thing is if we make some major changes which result in the front and back end not being connected.  Oh another potential blocker is the name of our project but we know that when the time roles around were most likely going to be changing the name to the shorthand KW to save some face during the presentations.  Other than that i'm very happy with the progress that is being made on the project.
 
@@ -8,7 +13,6 @@ Solomon - this week I worked to figure out ways to compile data over time. As we
 
 Nelson- This week I finished the basic integration of flask with connexion. Connexion works on top of flask to handle http requests. This enables for a standardized method to pass information to and from the client. In addition using swagger ui to handle the information leads to a cleaner and more efficient way of managing our requests. Blockers for me this week was handling issues with my computer that were not project related. For the next sprint I hope to be able to show how this improvement facilitates data storage and graphical representation.
 
-# Past Updates
 **10/31/19**
 Hagan - This week was exceptionally busy for me and I was not able to put as much work into the project as I would have liked.  This was due in part because I was recovering from my marathon (which I crushed) and dealing with a lot of administrative things with NROTC.  I have big plans for next week including an entire revamp of our website to improve its overall look so that it runs smoother, and looks more professional than it currently does.  Some of the blockers I am anticipating hitting in regards to that is making sure that when I am making these changes the front end and back end are still connected and we don't lose the actual functionality of the website.
 
