@@ -1,6 +1,8 @@
 # Weekly Update 
 **11/21/2019**
 Hagan - This week was a very chill week, we worked more on the statistics page to make it more of what we want, and will have it completely finished by next-week.  Overall the project is winding down, and we are beginning to prepare for our final presentations.  This morning we got the requirements for the poster so we are meeting this week to iron that out before thanksgiving break and make sure our presentation will be properly prepared.
+
+Nelson - This week my main focus was to figure out the best way to approach our statistics page. I worked on building a graphic that accessed the archive. However right now it is hard coded. It only creates a graphic for a specific subreddit with a I would like to implement a version with the google api that allows for our graphics to be created on the fly. My blockers this week were understanding the api as well as not being super familiar with the front end of website. For the next week I want to have the comment response time graph as well ui for selecting what time ranges and type of responses the user would want. 
  
 # Past Updates
 **11/14/2019**
