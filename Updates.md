@@ -2,6 +2,9 @@
 **11/28/2019
 Nelson - I wasn't sure if an update was necessary for this week since it is over break but just in case, I continued my work of last week connecting pushshift to our server. Blockers for me this week were traveling and thanksgiving, however this weekend I plan on getting a big portion done just to touch things up before the presentation. 
 
+Josh - This week was spent implementing our updated code to work on our website, which involved bug fixing and cleaning up the code a bit. Other than that, we completed our poster and designed a logo for KW. Next week we plan on touching up our statistics page, completing our slides, and preparing for our presentation.
+
+
 # Past Updates
 **11/21/2019**
 Hagan - This week was a very chill week, we worked more on the statistics page to make it more of what we want, and will have it completely finished by next-week.  Overall the project is winding down, and we are beginning to prepare for our final presentations.  This morning we got the requirements for the poster so we are meeting this week to iron that out before thanksgiving break and make sure our presentation will be properly prepared.
