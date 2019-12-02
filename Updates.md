@@ -4,6 +4,7 @@ Nelson - I wasn't sure if an update was necessary for this week since it is over
 
 Josh - This week was spent implementing our updated code to work on our website, which involved bug fixing and cleaning up the code a bit. Other than that, we completed our poster and designed a logo for KW. Next week we plan on touching up our statistics page, completing our slides, and preparing for our presentation.
 
+Hagan - Wasnt sure if we had to do one for this week because of break.  We just finalized the poster and created a logo for our senior project.  We plan on adding some finishing touches to our project before the presentation.
 
 # Past Updates
 **11/21/2019**
