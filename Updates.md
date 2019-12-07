@@ -1,12 +1,14 @@
 # Weekly Update 
+**12/6/2019**
+Nelson - This week I worked on using data queried from reddit to create the graphics. At first I wrote a script to store the data on our droplet however, unlike the data used to train our algorithms this data was not something worth storing. It would simply occupy too much space and take up too much time when there was no guarantee a user would query the same exact data. Since the response time reddit is greatly sped up by using pushshift instead of praw I feel confident that we can still provide reasonable response times. In addition while brainstorming with our team, I had the idea of making a script that could approximate what karma score would be the threshold between non-viral and viral. As of right now all adjustments are made manually, for the next week if I was able to implement this script we would be able to provide a more flexible service. 
+
+# Past Updates
 **11/28/2019**
 Nelson - I wasn't sure if an update was necessary for this week since it is over break but just in case, I continued my work of last week connecting pushshift to our server. Blockers for me this week were traveling and thanksgiving, however this weekend I plan on getting a big portion done just to touch things up before the presentation. 
 
 Josh - This week was spent implementing our updated code to work on our website, which involved bug fixing and cleaning up the code a bit. Other than that, we completed our poster and designed a logo for KW. Next week we plan on touching up our statistics page, completing our slides, and preparing for our presentation.
 
 Hagan - Wasnt sure if we had to do one for this week because of break.  We just finalized the poster and created a logo for our senior project.  We plan on adding some finishing touches to our project before the presentation.
-
-# Past Updates
 **11/21/2019**
 Hagan - This week was a very chill week, we worked more on the statistics page to make it more of what we want, and will have it completely finished by next-week.  Overall the project is winding down, and we are beginning to prepare for our final presentations.  This morning we got the requirements for the poster so we are meeting this week to iron that out before thanksgiving break and make sure our presentation will be properly prepared.
 
