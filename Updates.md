@@ -4,6 +4,9 @@ Nelson - This week I worked on using data queried from reddit to create the grap
 
 Hagan - This week I honestly did not do too much, we as a group got together and prepared for the final presentation, making sure our slides were complete and accurate and that we would not slip up when saying our new name.  We attended the practice session in Prof Obermyers class and felt confident for the final presentation.  The final presentation went very well with a lot of people expressing interest in our project.  Next week we will continue to clean up our website and add the finishing touches for the final sprint.
 
+Solomon- This week I did not contribute too much into the actual development of the project. I was in the process of finalizing a lot of details for a few offers as well as facing a bunch of finals (most of my classes were trying to be helpful by having their finals before finals). I worked to help organize and get our final presentation together as well as with the aesthetic and content of the poster. 
+
+
 # Past Updates
 **11/28/2019**
 Nelson - I wasn't sure if an update was necessary for this week since it is over break but just in case, I continued my work of last week connecting pushshift to our server. Blockers for me this week were traveling and thanksgiving, however this weekend I plan on getting a big portion done just to touch things up before the presentation. 
