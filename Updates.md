@@ -6,7 +6,8 @@ Hagan - This week I honestly did not do too much, we as a group got together and
 
 Solomon- This week I did not contribute too much into the actual development of the project. I was in the process of finalizing a lot of details for a few offers as well as facing a bunch of finals (most of my classes were trying to be helpful by having their finals before finals). I worked to help organize and get our final presentation together as well as with the aesthetic and content of the poster. 
 
-
+Josh - This week was busy overall, with multiple group projects being due, so I did not have a lot of time to contribute directly to development of the project. However, we did spend a lot of time as a group preparing our materials (poster, slides, presentation) for the senior project presentations. We also attended the rehearsal for the lightning talks, which helped us feel more prepared and confident going into the actual presentations. For our last week of development, we're planning on implementing an algorithm to try to determine the karma threshold that classifies a post as successful vs. non-successful. By doing this, we can then allow the user to enter any existent subreddit as input while still maintaining a more optimal prediction.
+ 
 # Past Updates
 **11/28/2019**
 Nelson - I wasn't sure if an update was necessary for this week since it is over break but just in case, I continued my work of last week connecting pushshift to our server. Blockers for me this week were traveling and thanksgiving, however this weekend I plan on getting a big portion done just to touch things up before the presentation. 
